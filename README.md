@@ -1,5 +1,7 @@
 # Split Bill With Friends
 
+**Live:** https://split-bill-with-friends-mu.vercel.app
+
 A React practice app for splitting a bill with a friend and keeping track of who owes who. Built while working through component composition, controlled forms, and lifting state up in React.
 
 ## What it does
